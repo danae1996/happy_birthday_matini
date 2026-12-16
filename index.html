@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="el" class="locked">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Χρόνια πολλά Ματίνα</title>
+<meta name="claude:search" content="A one-page birthday website for a friend turning 40, in a soft textured picture-book illustration style. It opens with an envelope you tap to open, then shows a childhood photo collage with balloons and a cake whose 4 and 0 candles wobble and can be blown out, illustrated party animals, sweet wishes on notes, a photo wall, a film strip of a trip, and a hand-drawn cake slice whose candle smoke writes a greeting. Cream, coral, mustard, teal and green.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:wght@500;700&family=Commissioner:wght@400;600;900&family=Mynerve&family=Comfortaa:wght@700&family=Alegreya:ital,wght@1,800&family=Advent+Pro:wght@700&family=GFS+Didot&family=Pacifico&family=M+PLUS+Rounded+1c:wght@800&family=JetBrains+Mono:wght@500;700&family=Anonymous+Pro:wght@400;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--pink:#f3d9cf;--pink2:#ef9f95;--org:#e0684f;--blue:#6fa9ae;--navy:#3b2f2a;--cream:#fbf6ee;--ink:#3b2f2a;--yel:#e9c04f;--grn:#8bb956;--brn:#8b5a2e}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.13;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .2 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+.ani{display:block;margin:0 auto;height:auto;overflow:visible}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.55 Commissioner,system-ui,sans-serif;overflow-x:clip}
+h1,h2,#film h3{font-family:"M PLUS Rounded 1c",Commissioner,sans-serif;font-weight:800;line-height:1;margin:0;text-transform:uppercase;letter-spacing:-.01em}
+.mono,.tape,#end p,.down,#msg,.n b,#blow,#nw,#again,.fn button{font-family:"JetBrains Mono",ui-monospace,monospace!important}
+.hand{font-family:Mynerve,"Comic Sans MS",cursive}
+button{font:600 17px Commissioner,sans-serif;cursor:pointer;border:0;border-radius:999px;min-height:48px;padding:0 26px}
+button:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+section{position:relative;padding:72px 16px}
+.wrap{max-width:1240px;margin:0 auto}
+.stk{position:absolute;display:block;pointer-events:none;z-index:3}.stk svg{display:block;width:100%;height:auto;overflow:visible}
+.sw{animation:sw 4s ease-in-out infinite;transform-origin:50% 0}@keyframes sw{50%{transform:rotate(6deg)}}
+/*anim*/
+.pig .blw{transform-box:view-box;transform-origin:38px 116px;animation:blow 1.8s ease-in-out infinite}
+@keyframes blow{0%,100%{transform:scaleX(.18)}35%,65%{transform:scaleX(1)}}
+.pig .toot{opacity:0;animation:toot 1.8s ease-in-out infinite}@keyframes toot{35%,60%{opacity:1}0%,30%,70%,100%{opacity:0}}
+.pig .tail{transform-box:fill-box;transform-origin:0 50%;animation:wag .5s ease-in-out infinite alternate}@keyframes wag{to{transform:rotate(25deg)}}
+.pig{animation:hop 1.8s ease-in-out infinite}@keyframes hop{35%{transform:translateY(-4px)}}
+.frog .bln{transform-box:view-box;transform-origin:112px 204px;animation:swayb 2.6s ease-in-out infinite}@keyframes swayb{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+.eye{transform-box:fill-box;transform-origin:center;animation:blink 4s infinite}@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.frog{animation:hop 2.6s ease-in-out infinite}
+.bear .cft{transform-box:view-box;transform-origin:56px 124px;animation:cft 2.2s ease-out infinite}@keyframes cft{0%{transform:scale(.15) rotate(-20deg);opacity:0}15%{opacity:1}70%{transform:scale(1.05);opacity:1}100%{transform:scale(1.2) translate(-6px,-6px);opacity:0}}
+.bear .pop2{transform-box:fill-box;transform-origin:80% 80%;animation:shk 2.2s ease-in-out infinite}@keyframes shk{0%,100%{transform:rotate(0)}6%{transform:rotate(-14deg)}12%{transform:rotate(4deg)}}
+.bear{transform-origin:50% 100%;animation:sway2 3s ease-in-out infinite}@keyframes sway2{50%{transform:rotate(-2.5deg)}}
+.armL{transform-box:fill-box;transform-origin:100% 100%;animation:wave .6s ease-in-out infinite alternate}.armR{transform-box:fill-box;transform-origin:0 100%;animation:wave2 .6s ease-in-out infinite alternate}
+@keyframes wave{to{transform:rotate(18deg)}}@keyframes wave2{to{transform:rotate(-18deg)}}
+.stk svg{animation:fl3 4s ease-in-out infinite}@keyframes fl3{50%{transform:translateY(-5px) rotate(4deg)}}
+#balloons ellipse{transform-box:fill-box;transform-origin:50% 100%;animation:bb 3.4s ease-in-out infinite}#balloons ellipse:nth-of-type(2){animation-delay:-1.2s}#balloons ellipse:nth-of-type(3){animation-delay:-2.1s}@keyframes bb{50%{transform:rotate(4deg) translateY(-3px)}}
+.n{animation:nb 5s ease-in-out infinite}.n:nth-child(2n){animation-delay:-2.5s}@keyframes nb{50%{translate:0 -4px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+html.locked,html.locked body{overflow:hidden}
+#intro{position:fixed;inset:0;z-index:60;background:var(--cream);display:grid;place-items:center;align-content:center;gap:26px;padding:20px;transition:opacity .8s ease}
+#intro.gone{opacity:0;pointer-events:none}
+.env{all:unset;position:relative;display:block;width:min(440px,84vw);height:calc(min(440px,84vw) * .66);cursor:pointer;perspective:1200px;container-type:inline-size;animation:float 3s ease-in-out infinite}
+.env:focus-visible{outline:3px solid var(--brn);outline-offset:8px;border-radius:8px}
+@keyframes float{50%{transform:translateY(-8px) rotate(-1deg)}}
+.env.open{animation:none}
+.env>*{position:absolute;display:block}
+.env .ebk{inset:0;background:#e3a189;border-radius:8px}
+.env .elt{left:6%;right:6%;top:6%;bottom:6%;background:#fffdf8;border-radius:4px;z-index:2;display:grid;place-items:center;font:600 9cqw/1 Caveat,Mynerve,cursive;color:var(--org);transition:transform .9s .55s cubic-bezier(.3,1.25,.5,1),color .3s .5s}
+.env:not(.open) .elt{color:transparent}
+.env .efr{inset:0;background:#f2c4b0;clip-path:polygon(0 0,50% 60%,100% 0,100% 100%,0 100%);z-index:3;border-radius:8px}
+.env .etx{left:0;right:0;bottom:7%;z-index:4;text-align:center;font:600 10cqw/1 Caveat,Mynerve,cursive;color:var(--brn)}
+.env .etx small{display:block;font-size:.8em;margin-top:1cqw;color:var(--org)}
+.env .efl{left:0;right:0;top:0;height:61%;background:#eaa98f;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:50% 0;z-index:5;transition:transform .6s ease,z-index 0s .3s}
+.env .esl{left:50%;top:57%;width:12%;transform:translate(-50%,-50%);z-index:6;transition:opacity .3s,transform .3s}
+.env .es{left:50%;top:9%;width:17%;z-index:6;transform:translateX(-50%) rotate(-6deg);transition:opacity .3s}.env.open .es{opacity:0}.env .es2{left:6%;bottom:8%;width:15%;z-index:4;transform:rotate(-8deg)}
+.env.open .efl{transform:rotateX(180deg);z-index:1}
+.env.open .esl{opacity:0;transform:translate(-50%,-50%) scale(.4)}
+.env.open .elt{transform:translateY(-55%)}
+#intro p{margin:0;font:500 15px 'JetBrains Mono',monospace;color:var(--brn);animation:bob 1.6s ease-in-out infinite}
+</style>
+<div id="intro" role="dialog" aria-label="Πρόσκληση">
+  <button class="env" type="button" id="envb" aria-label="Άνοιξε τον φάκελο: Happy Birthday to Matini">
+    <span class="ebk"></span>
+    <span class="elt">για σένα ♥</span>
+    <span class="efr"></span>
+    <span class="etx">Happy Birthday<small>to Matini</small></span>
+    <svg class="es" aria-hidden="true" viewBox="0 0 120 150"><g fill="none" stroke="#3b2f2a" stroke-linecap="round" stroke-linejoin="round" opacity=".92">
+  <path d="M48 70h24l8 54-6-6-6 8-6-8-6 8-6-8-6 8-6-6z" fill="#3b2f2a" stroke-width="2"/>
+  <path class="armL" d="M47 82 26 88" stroke-width="6"/><path class="armR" d="M73 82 94 88" stroke-width="6"/>
+  <circle cx="60" cy="46" r="23" fill="#fbf6ee" stroke-width="4"/>
+  <path d="M22 66c8-3 9-13 10-24 3-20 16-29 29-29 14 0 26 10 28 28 1 11 2 21 10 25" stroke-width="9"/>
+  <circle cx="51" cy="47" r="3.3" fill="#3b2f2a" stroke="none"/><circle cx="69" cy="47" r="3.3" fill="#3b2f2a" stroke="none"/>
+  <path d="M53 57q7 5 14 0" stroke-width="3"/>
+</g></svg>
+    <span class="efl"></span>
+    <svg class="esl" viewBox="0 0 100 92" aria-hidden="true"><path d="M50 84C22 64 6 48 7 31 8 18 20 9 32 11c9 1 15 8 18 14 3-6 9-13 18-14 12-2 24 7 25 20 1 17-15 33-43 53z" fill="#e0684f"/><path d="M26 28c3-5 8-7 12-6" stroke="#f3a08e" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
+  </button>
+  <p>πάτα τον φάκελο ♥</p>
+</div>
+
+<style>
+#hero{background:var(--cream);overflow:hidden;padding:40px 14px 60px}
+.hg{max-width:1180px;margin:0 auto;display:grid;gap:10px 48px;grid-template-areas:"t" "p" "b";align-items:center;text-align:center}
+@media(min-width:900px){.hg{grid-template-columns:minmax(0,1fr) minmax(0,560px);grid-template-areas:"t p" "b p";align-content:center;min-height:calc(100svh - 100px)}.ht{align-self:end}.hb{align-self:start}}
+.ht{grid-area:t}.hb{grid-area:b}.poster{grid-area:p}
+#hero h1{color:var(--org);font-size:clamp(42px,6.6vw,84px)}
+#hero .tape{display:inline-block;background:var(--pink);color:var(--navy);padding:10px 26px;margin:18px 0 6px;transform:rotate(-1.5deg);font-size:clamp(17px,2.2vw,21px);clip-path:polygon(1% 4%,99% 0,100% 96%,0 100%)}
+.poster{position:relative;width:min(560px,100%,calc((100svh - 40px)*.5625));aspect-ratio:9/16;margin:0 auto;container-type:inline-size}
+.poster>*{position:absolute}
+#balloons{left:-5%;top:3%;width:50%;animation:flt 5s ease-in-out infinite;transform-origin:70% 100%}
+@keyframes flt{50%{transform:translateY(-10px) rotate(-2deg)}}
+#kid{left:23%;top:11%;width:54%;filter:drop-shadow(3px 6px 10px rgba(40,30,60,.25))}
+#hat{left:38.5%;top:2%;width:17%;transform:rotate(-8deg);transform-origin:50% 100%;animation:hat 3s ease-in-out infinite}
+@keyframes hat{50%{transform:rotate(-3deg)}}
+.st{width:9%;animation:tw 2.4s ease-in-out infinite}
+#cake{right:-8%;top:32.5%;width:56%;cursor:pointer;overflow:visible;filter:drop-shadow(2px 5px 6px rgba(40,30,60,.2))}
+.cdl{transform-box:fill-box;transform-origin:50% 100%;animation:wob 1.1s ease-in-out infinite alternate}
+.cdl.b{animation-delay:-.55s}
+@keyframes wob{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}
+.flame{transform-box:fill-box;transform-origin:50% 90%;animation:fl .18s ease-in-out infinite alternate;transition:transform .35s,opacity .35s}
+@keyframes fl{from{transform:scale(1,1) skewX(-3deg)}to{transform:scale(.9,1.12) skewX(4deg)}}
+.out .flame{animation:none;transform:scale(0);opacity:0}
+.smoke{opacity:0}
+.out .smoke{animation:sm 1.8s ease-out forwards}
+@keyframes sm{0%{opacity:.8;transform:translateY(0)}100%{opacity:0;transform:translateY(-60px)}}
+.spark{transform-box:fill-box;transform-origin:center;animation:tw 1.6s ease-in-out infinite}
+@keyframes tw{50%{transform:scale(.6) rotate(20deg)}}
+#ttl{left:2%;right:2%;top:67.5%;text-align:center;line-height:1;transform:rotate(-2deg)}
+#ttl .l1{font:800 10.5cqw/1 "M PLUS Rounded 1c",Commissioner,sans-serif;color:var(--org)}#ttl .l2{font:800 15cqw/1 "M PLUS Rounded 1c",Commissioner,sans-serif;color:var(--brn);margin-top:1cqw}#ttl .row{display:flex;justify-content:center;gap:.6cqw;margin:.8cqw 0}
+#ttl i{font-style:normal;display:inline-block;padding:.4cqw 1.3cqw;font-size:9.5cqw;border:.5cqw solid var(--cream);box-shadow:.6cqw .8cqw 0 rgba(42,33,64,.18)}
+#note{left:6%;right:6%;top:90.5%;text-align:center;color:#3f3a72;font-size:3.7cqw;line-height:1.3;transform:rotate(-1deg);margin:0}
+#blow{background:var(--org);color:var(--cream);margin-top:8px;box-shadow:0 5px 0 #b9503a}
+#blow:active{transform:translateY(3px);box-shadow:0 2px 0 #b9503a}
+#msg{min-height:30px;margin:14px 0 0;font-size:20px}
+.down{display:inline-block;margin-top:6px;color:var(--ink);text-decoration:none;font-size:15px;opacity:.75;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(6px)}}
+.deco{position:absolute;pointer-events:none}
+.tatw{text-align:center;margin:-10px 0 6px}.tat{width:min(120px,26vw);animation:tw2 3s ease-in-out infinite;transform-origin:50% 100%}@keyframes tw2{50%{transform:rotate(-5deg)}}
+@media(max-width:899px){.deco+.deco{display:none}.poster{width:min(560px,100%)}}
+</style>
+<section id="hero">
+  <div class="tatw"><svg class="ani tat" role="img" aria-label="Το ανθρωπάκι-τατουάζ της Ματίνας" viewBox="0 0 120 150"><g fill="none" stroke="#3b2f2a" stroke-linecap="round" stroke-linejoin="round" opacity=".92">
+  <path d="M48 70h24l8 54-6-6-6 8-6-8-6 8-6-8-6 8-6-6z" fill="#3b2f2a" stroke-width="2"/>
+  <path class="armL" d="M47 82 26 88" stroke-width="6"/><path class="armR" d="M73 82 94 88" stroke-width="6"/>
+  <circle cx="60" cy="46" r="23" fill="#fbf6ee" stroke-width="4"/>
+  <path d="M22 66c8-3 9-13 10-24 3-20 16-29 29-29 14 0 26 10 28 28 1 11 2 21 10 25" stroke-width="9"/>
+  <circle cx="51" cy="47" r="3.3" fill="#3b2f2a" stroke="none"/><circle cx="69" cy="47" r="3.3" fill="#3b2f2a" stroke="none"/>
+  <path d="M53 57q7 5 14 0" stroke-width="3"/>
+</g></svg></div>
+  <div class="hg">
+    <div class="ht">
+      <h1>Το Ματίνι μας<br>έγινε 40!</h1>
+      <div class="tape">Να ζήσει το καλύτερο Ματίνι!</div>
+    </div>
+    <div class="poster">
+      <svg id="balloons" viewBox="0 0 300 470" aria-hidden="true">
+        <g fill="none" stroke="#a88a6a" stroke-width="2"><path d="M96 168Q130 300 200 440"/><path d="M196 126Q176 290 200 440"/><path d="M70 286Q140 360 200 440"/></g>
+        <ellipse cx="96" cy="110" rx="50" ry="60" fill="#e5a93c"/><path d="M92 168l4 8 4-8z" fill="#d0952c"/>
+        <ellipse cx="196" cy="68" rx="52" ry="62" fill="#e0684f"/><path d="M192 128l4 8 4-8z" fill="#c9573f"/>
+        <ellipse cx="70" cy="232" rx="44" ry="54" fill="#6fa9ae"/><path d="M66 284l4 8 4-8z" fill="#5c9499"/>
+        <g fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="5" stroke-linecap="round"><path d="M72 84q-8 14-6 28"/><path d="M172 42q-8 14-6 28"/><path d="M50 210q-6 12-4 24"/></g>
+      </svg>
+      <img id="kid" src="kid.png" alt="Η Ματίνα παιδάκι με φορεματάκι, ασπρόμαυρη, κομμένη σαν αυτοκόλλητο">
+      <svg id="hat" viewBox="0 0 100 130" aria-hidden="true"><defs><clipPath id="hc"><path d="M50 18 92 122Q50 136 8 122Z"/></clipPath></defs>
+        <path d="M50 18 92 122Q50 136 8 122Z" fill="#6fa9ae"/><g clip-path="url(#hc)" stroke="#8bb956" stroke-width="9"><path d="M0 56 100 36M0 86 100 66M0 116 100 96"/></g>
+        <circle cx="50" cy="14" r="12" fill="#e0684f"/></svg>
+      <span class="stk" data-s="disco" style="right:4%;top:14%;width:20%"></span>
+      <span class="stk" data-s="disco" style="left:4%;top:52%;width:16%;transform:rotate(140deg)"></span>
+      <div id="ttl"><div class="l1">Χρόνια πολλά</div><div class="l2">Ματίνι!</div></div>
+      <svg id="cake" class="pc" viewBox="0 0 400 430" role="img" aria-label="Τούρτα με κεράκια 4 και 0. Πάτα για να τα σβήσεις.">
+      <defs>
+        <pattern id="str" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="14" height="14" fill="#6fa9ae"/><rect width="5" height="14" fill="#fbf6ee"/></pattern>
+        <pattern id="str2" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="14" height="14" fill="#e0684f"/><rect width="5" height="14" fill="#fbf6ee"/></pattern>
+        <radialGradient id="fg" cx="50%" cy="70%" r="60%"><stop offset="0" stop-color="#fff6c2"/><stop offset=".45" stop-color="#e9c04f"/><stop offset="1" stop-color="#e0684f"/></radialGradient>
+      </defs>
+      <path class="spark" d="M70 120l6 16 16 6-16 6-6 16-6-16-16-6 16-6z" fill="none" stroke="#e9c04f" stroke-width="3"/>
+      <path class="spark" style="animation-delay:-.8s" d="M335 95l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" fill="none" stroke="#e9c04f" stroke-width="3"/>
+      <!-- plate -->
+      <ellipse cx="200" cy="400" rx="185" ry="24" fill="#6fa9ae"/>
+      <ellipse cx="200" cy="393" rx="170" ry="18" fill="#f7efe1"/>
+      <!-- bottom tier -->
+      <rect x="55" y="285" width="290" height="108" rx="14" fill="#ef9f95" stroke="#e0684f" stroke-width="7"/>
+      <path d="M58 330H342" stroke="#e0684f" stroke-width="7"/>
+      <g stroke="#6fa9ae" stroke-width="6" stroke-linecap="round"><path d="M190 305h130M220 318h95M200 352h120M240 368h80M90 375h60"/></g>
+      <!-- top tier -->
+      <rect x="95" y="205" width="210" height="88" rx="12" fill="#f6cbc2" stroke="#e0684f" stroke-width="7"/>
+      <g stroke="#6fa9ae" stroke-width="6" stroke-linecap="round"><path d="M120 250h80M140 266h60M230 270h50"/></g>
+      <!-- frosting -->
+      <path d="M90 214c0-20 20-30 110-30s110 10 110 30c0 14-12 12-16 24-4 12-16 12-18 0-3-14-16-12-20 2-4 16-20 16-22 0-2-12-18-14-22 0-4 14-22 14-24 0-2-12-18-12-22 4-4 14-20 12-20-4-1-12-14-10-16 0-4 10-14 4-14-8 0-10-6-8-6-18z" fill="#e0684f"/>
+      <g fill="#fbf6ee"><rect x="120" y="196" width="12" height="7" rx="2" transform="rotate(-20 126 199)"/><rect x="155" y="190" width="12" height="7" rx="2" transform="rotate(25 161 193)"/><rect x="250" y="192" width="12" height="7" rx="2" transform="rotate(-30 256 195)"/><rect x="280" y="203" width="12" height="7" rx="2" transform="rotate(15 286 206)"/><rect x="105" y="213" width="12" height="7" rx="2" transform="rotate(40 111 216)"/><rect x="230" y="208" width="12" height="7" rx="2" transform="rotate(5 236 211)"/></g>
+      <!-- candles -->
+      <g class="cdl">
+        <path d="M150 192V80" stroke="none"/>
+        <text x="150" y="196" text-anchor="middle" font-family="Commissioner" font-weight="900" font-size="128" fill="url(#str)" stroke="#f7efe1" stroke-width="7" paint-order="stroke">4</text>
+        <path d="M150 104v-14" stroke="#2a2140" stroke-width="3" stroke-linecap="round"/>
+        <path class="flame" d="M150 52c10 14 14 22 14 30a14 14 0 0 1-28 0c0-8 4-16 14-30z" fill="url(#fg)"/>
+        <g class="smoke" fill="none" stroke="#9a8fa6" stroke-width="3" stroke-linecap="round"><path d="M150 88c-8-10 8-16 0-28s8-16 0-26"/></g>
+      </g>
+      <g class="cdl b">
+        <text x="250" y="196" text-anchor="middle" font-family="Commissioner" font-weight="900" font-size="128" fill="url(#str2)" stroke="#f7efe1" stroke-width="7" paint-order="stroke">0</text>
+        <path d="M250 104v-14" stroke="#2a2140" stroke-width="3" stroke-linecap="round"/>
+        <path class="flame" d="M250 52c10 14 14 22 14 30a14 14 0 0 1-28 0c0-8 4-16 14-30z" fill="url(#fg)"/>
+        <g class="smoke" fill="none" stroke="#9a8fa6" stroke-width="3" stroke-linecap="round"><path d="M250 88c8-10-8-16 0-28s-8-16 0-26"/></g>
+      </g>
+    </svg>
+      <p id="note" class="hand">Να είσαι πάντα ο χαρούμενος άνθρωπος που είσαι και να έχεις πάντα μαζί σου την τρέλα που κουβαλάς. Σ'αγαπώ πολύ! &lt;33</p>
+    </div>
+    <div class="hb">
+      <button id="blow" type="button">Φύσα τα κεράκια</button>
+      <p id="msg" class="hand"></p>
+      <a class="down" href="#then">κατέβα, έχει κι άλλα ↓</a>
+    </div>
+  </div>
+</section>
+
+<style>
+#then{background:#f6e3d3}
+#then h2{font-size:clamp(36px,6vw,58px);text-align:center;color:var(--navy)}
+.tn{max-width:980px;margin:40px auto 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:40px;align-items:center}
+.tn figure{margin:0;text-align:center}
+.tn figcaption{font-family:Mynerve,cursive;font-size:30px;color:var(--org);margin-top:10px}
+.old{background:#fffaf2;padding:14px 14px 0;box-shadow:0 14px 26px rgba(60,20,50,.22);transform:rotate(-4deg);position:relative;max-width:380px;margin:0 auto}
+.old img{display:block;width:100%}.old span{display:block;font-family:Mynerve,cursive;font-size:20px;padding:12px 0 16px}
+.old::before{content:"";position:absolute;top:-14px;left:50%;width:100px;height:28px;margin-left:-50px;background:var(--yel);opacity:.85;transform:rotate(-4deg)}
+.old.now{transform:rotate(3deg)}.old.now::before{background:var(--blue);transform:rotate(3deg)}
+.tn p{grid-column:1/-1;text-align:center;font-size:20px;margin:0}
+</style>
+<section id="then">
+  <h2>Τότε &amp; τώρα</h2>
+  <div class="tn">
+    <figure><div class="old"><img src="kid2.jpg" alt="Η Ματίνα παιδάκι με γαλάζιο φόρεμα και φιογκάκι"><span>μικρό Ματίνι</span></div><figcaption>τότε</figcaption></figure>
+    <figure><div class="old now"><img src="now.jpg" alt="Η Ματίνα σήμερα, χαμογελαστή, με κοτσιδάκια"><span>Ματίνι, 40 χρονών</span></div><figcaption>τώρα</figcaption></figure>
+  </div>
+</section>
+
+<style>
+#wishes{background:#8fb9b4;color:var(--cream)}
+#wishes h2{font-size:clamp(36px,6vw,58px);text-align:center;margin-bottom:44px}
+#wishes .sub{text-align:center;margin:10px auto 40px;max-width:46ch;opacity:.92}
+.notes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr));gap:26px}
+.n{background:var(--c);color:var(--ink);padding:30px 24px 26px;font-family:"Courier New",Courier,"Anonymous Pro",monospace;font-size:18px;line-height:1.5;letter-spacing:.01em;text-shadow:0 0 .6px rgba(59,47,42,.7);transform:rotate(var(--r));box-shadow:0 10px 18px rgba(20,30,60,.22);position:relative;transition:transform .25s}
+.n:hover{transform:rotate(0) scale(1.03)}
+.n::before{content:"";position:absolute;top:-12px;left:50%;width:86px;height:24px;margin-left:-43px;background:rgba(247,239,225,.7);transform:rotate(-3deg)}
+.n b{display:block;font:900 15px Commissioner,sans-serif;color:var(--org);margin-bottom:8px}
+.more{text-align:center;margin-top:46px}
+#nw{background:var(--cream);color:var(--blue);box-shadow:0 5px 0 #26668f}
+#one{max-width:560px;margin:22px auto 0;font-size:19px;font-family:"Courier New",Courier,"Anonymous Pro",monospace!important;line-height:1.5;min-height:70px;text-align:center}
+#one.pop{animation:pop .45s}
+@keyframes pop{0%{transform:scale(.8);opacity:0}100%{transform:scale(1);opacity:1}}
+</style>
+<section id="wishes" style="overflow:hidden">
+  <svg class="ani bear" style="width:min(190px,46vw);margin-bottom:10px" viewBox="0 0 220 250" aria-hidden="true">
+ <g class="cft"> <g fill="#fbf6ee"><circle cx="30" cy="70" r="6"/><circle cx="56" cy="40" r="6"/><circle cx="18" cy="104" r="6"/><circle cx="74" cy="66" r="5"/></g>
+ <g fill="none" stroke="#e0684f" stroke-width="5" stroke-linecap="round"><path d="M36 44q8 8 0 14t4 14"/><path d="M14 84q10-4 14 4t14 0"/><path d="M50 96q6 8 14 4"/></g></g>
+ <circle cx="178" cy="214" r="13" fill="#8b5a2e"/>
+ <path d="M112 96c38 0 62 40 66 90 4 46-14 60-66 60s-74-12-72-56c2-52 30-94 72-94z" fill="#8b5a2e"/>
+ <circle cx="86" cy="52" r="15" fill="#8b5a2e"/><circle cx="150" cy="52" r="15" fill="#8b5a2e"/><ellipse cx="86" cy="54" rx="7" ry="9" fill="#f3e0c0"/><ellipse cx="150" cy="54" rx="7" ry="9" fill="#f3e0c0"/>
+ <ellipse cx="118" cy="88" rx="48" ry="42" fill="#8b5a2e"/>
+ <ellipse cx="78" cy="94" rx="7" ry="9" fill="#2f3b3a"/><circle cx="104" cy="80" r="3.5" fill="#2f3b3a"/><circle cx="132" cy="80" r="3.5" fill="#2f3b3a"/>
+ <path d="M94 104q12 8 22 0" fill="none" stroke="#2f3b3a" stroke-width="3" stroke-linecap="round"/>
+ <path d="M104 128l14 8-14 8zM132 128l-14 8 14 8z" fill="#e0684f"/>
+ <defs><clipPath id="bh"><path d="M120 6 146 54Q124 60 100 52z"/></clipPath></defs><path d="M120 6 146 54Q124 60 100 52z" fill="#6fa9ae"/><g clip-path="url(#bh)" stroke="#8bb956" stroke-width="6"><path d="M90 30 150 18M90 46 150 34"/></g><circle cx="120" cy="6" r="9" fill="#e0684f"/>
+ <g class="pop2"><path d="M36 128 92 114 82 172z" fill="#e9c04f"/><g fill="#e0684f"><circle cx="66" cy="134" r="3.5"/><circle cx="80" cy="150" r="3.5"/><circle cx="62" cy="152" r="3"/><circle cx="76" cy="130" r="3"/></g></g>
+ <path d="M150 150q-34 6-66 18M84 168q-8 6-2 14M70 188q36 4 82-4M56 232h22M58 240h18" fill="none" stroke="#5c3a1c" stroke-width="3.5" stroke-linecap="round"/>
+</svg><span class="stk" data-s="cstar" style="left:2%;top:8px;width:min(80px,13vw);transform:rotate(-15deg)"></span><span class="stk" data-s="bolt" style="right:3%;top:10px;width:min(46px,8vw);transform:rotate(14deg)"></span>
+  <div class="wrap">
+    <h2>ΕΥΧΟΥΛΙΝΙ ΓΙΑ ΤΟ ΜΑΤΙΝΟΥΛΙΝΙ</h2>
+    <div class="notes" id="notes"></div>
+    <div class="more">
+      <button id="nw" type="button">Τράβα κι άλλη ευχή</button>
+      <p id="one" class="hand" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<style>
+#us{background:#f4ede2}
+#us h2{font-size:clamp(36px,6vw,58px);text-align:center;color:var(--org);margin-bottom:44px}
+.board{columns:3 150px;column-gap:clamp(16px,3vw,34px);max-width:1100px;margin:0 auto}
+.it{border-radius:0;min-height:0;break-inside:avoid;display:block;width:100%;margin:0 0 38px;background:none;border:0;padding:0;font:inherit;color:inherit;cursor:zoom-in;text-align:center;position:relative;transform:rotate(var(--r)) translateY(30px);opacity:0;transition:transform .6s cubic-bezier(.2,.8,.3,1.2),opacity .6s}
+.it.in{transform:rotate(var(--r));opacity:1}
+.it:hover{transform:rotate(0) scale(1.03);z-index:2}
+.it img{display:block;width:100%;height:auto}
+.it span{display:block;font-family:Mynerve,cursive;font-size:clamp(15px,2vw,20px)}
+@media(max-width:600px){.pol{padding:7px 7px 0}.prt{padding:5px}.dot{padding:10px 10px 0}.dot img{border-width:6px}.dot span{margin:0 -10px}.nt{font-size:18px;padding:14px 10px}.it,.nt{margin-bottom:26px}}
+.pol{background:#fffaf2;padding:12px 12px 0;box-shadow:0 12px 22px rgba(60,20,50,.2)}
+.pol img{aspect-ratio:1;object-fit:cover}
+.pol span{padding:10px 4px 14px}
+.pol::before,.prt::before,.prt::after{content:"";position:absolute;background:var(--t);opacity:.85;height:26px}
+.pol::before{top:-13px;left:50%;width:92px;margin-left:-46px;transform:rotate(4deg)}
+.prt{background:#fff;padding:8px;box-shadow:0 10px 18px rgba(60,20,50,.18)}
+.prt::before{top:-8px;left:-18px;width:70px;transform:rotate(-35deg)}
+.prt::after{bottom:30px;right:-18px;width:70px;transform:rotate(-35deg)}
+.prt span{padding:8px 0 2px;font-size:18px}
+.trn img{clip-path:polygon(0 2%,6% 0,14% 2%,22% 0,31% 1.5%,40% 0,50% 2%,61% 0,70% 1.5%,80% 0,90% 2%,100% 0,99% 25%,100% 50%,98.5% 75%,100% 100%,90% 98%,80% 100%,68% 98.5%,57% 100%,45% 98%,33% 100%,21% 98.5%,10% 100%,0 98%,1.5% 75%,0 50%,1% 25%);filter:drop-shadow(0 8px 10px rgba(60,20,50,.2))}
+.trn span{position:absolute;left:50%;bottom:-16px;transform:translateX(-50%) rotate(-3deg);background:var(--yel);padding:4px 14px;white-space:nowrap}
+.dot{background:radial-gradient(#6b4f3a 26%,transparent 29%) 0 0/16px 16px,#fffaf2;padding:20px 20px 0;box-shadow:0 12px 22px rgba(60,20,50,.2)}.dot img{border:12px solid var(--blue)}.dot span{padding:10px 0 14px;background:#fffaf2;margin:0 -20px}
+.it .stk{width:26%}
+.ds{break-inside:avoid;position:relative;margin:0 auto 34px;width:40%}.ds .stk{position:relative;width:100%}
+.nt{break-inside:avoid;margin:0 0 38px;padding:20px 18px;font-family:Mynerve,cursive;font-size:24px;line-height:1.25;text-align:center;color:var(--navy);background:var(--c);transform:rotate(var(--r));box-shadow:0 8px 14px rgba(60,20,50,.15)}
+.dd{break-inside:avoid;display:block;width:42%;margin:0 auto 34px}
+#film{background:#4a3b32;color:var(--cream);padding:58px 0 64px}
+#film h3{font-size:clamp(30px,5vw,44px);margin:0 16px 22px;text-align:center}
+.strip{position:relative;padding:30px 0;background:#0f0d14}
+.strip::before,.strip::after{content:"";position:absolute;left:0;right:0;height:14px;background:repeating-linear-gradient(90deg,transparent 0 14px,#f7efe1 14px 30px,transparent 30px 44px);opacity:.85}
+.strip::before{top:8px}.strip::after{bottom:8px}
+.reel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 16px;scrollbar-width:none}
+.reel::-webkit-scrollbar{display:none}
+.fr{border-radius:0;min-height:0;flex:none;scroll-snap-align:center;height:min(420px,62vw);border:0;padding:0;background:none;cursor:zoom-in;position:relative}
+.fr img{height:100%;width:auto;display:block}
+.fr span{position:absolute;left:10px;bottom:8px;font-family:Mynerve,cursive;font-size:18px;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.7)}
+.fn{display:flex;justify-content:center;gap:14px;margin-top:22px}
+.fn button{background:var(--cream);color:#1f1b26;min-width:48px;padding:0 18px}
+#lb{position:fixed;inset:0;background:rgba(30,20,40,.85);display:none;place-items:center;padding:20px;z-index:20;cursor:zoom-out}
+#lb.on{display:grid}
+#lb img{max-width:100%;max-height:82vh;border:12px solid #fffaf2;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+#lb p{color:var(--cream);font-family:Mynerve,cursive;font-size:24px;text-align:center;margin:12px 0 0}
+</style>
+<section id="us">
+  <div class="wrap">
+    <svg class="ani frog" style="width:min(150px,38vw);margin-bottom:6px" viewBox="0 0 200 280" aria-hidden="true">
+ <g class="bln"> <path d="M150 94q-10 50-40 110" fill="none" stroke="#c9a77a" stroke-width="3"/>
+ <ellipse cx="150" cy="50" rx="30" ry="38" fill="#e8913a"/><path d="M146 86l4 8 4-8z" fill="#d9792a"/><path d="M136 34q-6 10-4 20" stroke="#fff" stroke-opacity=".45" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+ <path d="M84 228v34M116 228v34" stroke="#8bb956" stroke-width="12" stroke-linecap="round"/><path d="M72 266h22M106 266h22" stroke="#7aa848" stroke-width="6" stroke-linecap="round"/>
+ <path d="M100 120c34 0 48 30 46 62-2 34-18 54-46 54s-46-20-46-54c-2-32 12-62 46-62z" fill="#8bb956"/>
+ <ellipse cx="100" cy="196" rx="28" ry="32" fill="#b5d48a"/>
+ <circle cx="72" cy="82" r="18" fill="#8bb956"/><circle cx="128" cy="82" r="18" fill="#8bb956"/><ellipse cx="100" cy="112" rx="54" ry="40" fill="#8bb956"/>
+ <g class="eye"><circle cx="72" cy="82" r="4" fill="#2f3b3a"/><circle cx="128" cy="82" r="4" fill="#2f3b3a"/></g>
+ <ellipse cx="60" cy="118" rx="10" ry="8" fill="#ef9f95"/><ellipse cx="140" cy="118" rx="10" ry="8" fill="#ef9f95"/>
+ <path d="M84 112q16 10 32 0" stroke="#2f3b3a" stroke-width="3" fill="none" stroke-linecap="round"/>
+ <path d="M88 146l12 7-12 7zM112 146l-12 7 12 7z" fill="#e0684f"/>
+ <path d="M124 168q8 22-12 34" stroke="#7aa848" stroke-width="10" fill="none" stroke-linecap="round"/>
+ <path d="M100 40 116 78Q100 82 84 78z" fill="#6fa9ae"/><path d="M100 22l4 9 10 1-8 6 3 10-9-6-9 6 3-10-8-6 10-1z" fill="#e9c04f"/>
+</svg>
+    <h2>ΜΑΤΙΝΙ &amp; ΦΙΛΟΙ</h2>
+    <div class="board" id="wall"></div>
+  </div>
+</section>
+<section id="film" aria-label="Βαρκελώνη" style="position:relative;overflow:hidden"><span class="stk" data-s="disco" style="right:5%;top:20px;width:min(90px,16vw)"></span><span class="stk" data-s="cstar" style="left:5%;top:30px;width:min(70px,12vw);transform:rotate(-12deg)"></span>
+  <h3>Barcelona, 01.2026</h3>
+  <div class="strip"><div class="reel" id="reel" tabindex="0"></div></div>
+  <div class="fn"><button type="button" id="fp" aria-label="Προηγούμενη">←</button><button type="button" id="fx" aria-label="Επόμενη">→</button></div>
+  <div id="lb" role="dialog" aria-label="Φωτογραφία σε μεγέθυνση"><div><img alt=""><p></p></div></div>
+</section>
+
+<style>
+#end{background:var(--org);position:relative;color:var(--cream);text-align:center;padding:90px 16px}
+#end h2{font-size:clamp(42px,9vw,100px)}
+#end p{font-size:20px;max-width:40ch;margin:20px auto 30px}
+#again{background:var(--cream);color:var(--org);box-shadow:0 5px 0 #b63f1b}
+#end small{display:block;margin-top:40px;font-family:Mynerve,cursive;font-size:22px}
+</style>
+<section id="end" style="overflow:hidden">
+  <svg class="ani pig" style="width:min(230px,56vw);margin-bottom:18px" viewBox="0 0 260 170" aria-hidden="true">
+ <g fill="#e98f7b"><rect x="70" y="118" width="18" height="36" rx="8"/><rect x="100" y="122" width="18" height="34" rx="8"/><rect x="160" y="122" width="18" height="34" rx="8"/><rect x="190" y="118" width="18" height="36" rx="8"/></g>
+ <ellipse cx="140" cy="96" rx="96" ry="58" fill="#f2a593"/>
+ <path d="M72 50 92 32 100 60z" fill="#e98f7b"/>
+ <ellipse cx="48" cy="98" rx="14" ry="18" fill="#e98f7b"/><circle cx="44" cy="92" r="3" fill="#8a3e30"/><circle cx="44" cy="104" r="3" fill="#8a3e30"/>
+ <circle cx="78" cy="80" r="3.5" fill="#2f3b3a"/>
+ <path class="tail" d="M234 86q14-10 12 2t10 0" stroke="#e98f7b" stroke-width="4" fill="none" stroke-linecap="round"/>
+ <g transform="rotate(-14 92 32)"><defs><clipPath id="ph2"><path d="M92 0 112 46Q92 52 72 46z"/></clipPath></defs><path d="M92 0 112 46Q92 52 72 46z" fill="#6fa9ae"/><g clip-path="url(#ph2)" stroke="#8bb956" stroke-width="6"><path d="M60 22 120 12M60 38 120 28"/></g><circle cx="92" cy="0" r="8" fill="#e0684f"/></g>
+ <g class="blw"><path d="M38 116 6 122" stroke="#6fa9ae" stroke-width="7" stroke-linecap="round"/><path d="M38 116 6 122" stroke="#8bb956" stroke-width="7" stroke-dasharray="5 5"/>
+ <path d="M8 122c-8 2-6 14 2 12s6-9 0-8" stroke="#6fa9ae" stroke-width="5" fill="none" stroke-linecap="round"/></g><g class="toot" stroke="#3b2f2a" stroke-width="2.5" stroke-linecap="round"><path d="M-4 104l-8-6M-6 124h-11M-4 142l-8 6"/></g>
+</svg><span class="stk" data-s="disco" style="left:6%;top:50px;width:min(90px,16vw)"></span><span class="stk" data-s="disco" style="right:8%;bottom:60px;width:min(90px,16vw);transform:rotate(160deg)"></span>
+  <h2>Χρόνια πολλά,<br>Ματίνι!</h2>
+  <p>Να είσαι πάντα ο χαρούμενος άνθρωπος που είσαι και να κρατάς πάντα την τρέλα σου κοντά σου. Είμαστε τυχεροί που σε έχουμε.</p>
+  <button id="again" type="button">Κι άλλο κομφετί!</button>
+  <small>Σ'αγαπώ πολύ! ♥</small>
+</section>
+
+<style>
+#slice{background:#f8f1e4;padding:60px 16px 70px;text-align:center}
+#slice svg{width:min(420px,90vw);height:auto;display:block;margin:0 auto;overflow:visible}
+.fl2{transform-box:fill-box;transform-origin:50% 90%;animation:fl .22s ease-in-out infinite alternate}
+#slice .o{fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+#slice .ln{stroke-dasharray:1;stroke-dashoffset:1;opacity:0}#slice .o{opacity:0}#smk{opacity:0}
+#slice .f{opacity:0}
+#slice .pop{transform-box:fill-box;transform-origin:center;transform:scale(0)}
+#smk{fill:none;stroke:#3a3a3e;stroke-width:4;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
+.wr{fill:transparent;stroke:#3a3a3e;stroke-width:1.6;stroke-dasharray:900;stroke-dashoffset:900;font-family:Caveat,Mynerve,cursive;font-weight:600}
+#slice.go .o,#slice.go .ln,#slice.go #smk{animation:draw var(--t,.8s) ease-in-out var(--d) forwards}
+#slice.go .f{animation:fi .6s ease calc(var(--d) + .55s) forwards}
+#slice.go .pop{animation:pop .45s cubic-bezier(.3,1.6,.5,1) var(--d) forwards}
+#slice.go .wr{animation:wr 2.4s ease-in-out var(--d) forwards,wf .6s ease calc(var(--d) + 2.2s) forwards}
+@keyframes draw{0%{opacity:1}to{stroke-dashoffset:0;opacity:1}}@keyframes fi{to{opacity:1}}@keyframes pop{to{transform:scale(1)}}@keyframes wr{to{stroke-dashoffset:0}}@keyframes wf{to{fill:#3a3a3e}}
+@media (prefers-reduced-motion:reduce){#slice .o,#slice .ln,#smk,.wr{stroke-dashoffset:0}#slice .f{opacity:1}#slice .pop{transform:none}.wr{fill:#3a3a3e}}
+</style>
+<section id="slice" aria-label="Happy birthday Matini">
+  <svg viewBox="0 0 400 560" role="img" aria-label="Κομμάτι τούρτας που ζωγραφίζεται σιγά σιγά· ο καπνός από το κεράκι γράφει Happy birthday Matini">
+    <defs><filter id="brush"><feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="2" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="3.5"/></filter></defs>
+    <text class="wr" style="--d:5.4s" x="200" y="78" text-anchor="middle" font-size="58">Happy birthday</text>
+    <text class="wr" style="--d:6.8s" x="200" y="150" text-anchor="middle" font-size="72">Matini</text>
+    <path id="smk" pathLength="1" style="--d:3.9s;--t:1.6s" d="M232 238C236 214 170 224 128 210C78 192 52 170 70 146C84 122 46 104 40 86"/>
+    <g filter="url(#brush)">
+      <ellipse class="f" style="--d:0s" cx="200" cy="470" rx="170" ry="52" fill="#e8572a"/>
+      <ellipse class="o" style="--d:0s" pathLength="1" cx="200" cy="470" rx="170" ry="52" stroke="#d84a20"/>
+      <g id="loops" fill="none" stroke="#dcc6ea" stroke-width="3.5"></g>
+      <path class="f" style="--d:1.1s" d="M118 356 312 362 310 470 120 474z" fill="#f7cfa6"/>
+      <path class="o" style="--d:1.1s" pathLength="1" d="M118 356 312 362 310 470 120 474z" stroke="#eab78a"/>
+      <path class="f" style="--d:1.7s" d="M112 352C110 330 116 318 130 312c4-10 16-12 22-4 6-8 18-6 22 2 40 10 100 26 140 42v14L118 360z" fill="#ee8ab5"/>
+      <path class="o" style="--d:1.7s" pathLength="1" d="M112 352C110 330 116 318 130 312c4-10 16-12 22-4 6-8 18-6 22 2 40 10 100 26 140 42v14L118 360z" stroke="#e276a5"/>
+      <path class="ln" style="--d:2.3s;--t:.5s" pathLength="1" d="M112 352 120 476" stroke="#ee8ab5" stroke-width="10" stroke-linecap="round"/>
+      <path class="ln" style="--d:2.6s;--t:.5s" pathLength="1" d="M122 400 310 404" stroke="#ee8ab5" stroke-width="9" stroke-linecap="round"/>
+      <path class="ln" style="--d:2.9s;--t:.5s" pathLength="1" d="M122 440 310 443" stroke="#ee8ab5" stroke-width="9" stroke-linecap="round"/>
+      <rect class="f" style="--d:3s" x="226" y="276" width="13" height="64" rx="3" fill="#dccbea"/>
+      <rect class="o" style="--d:3s" pathLength="1" x="226" y="276" width="13" height="64" rx="3" stroke="#c9b3dd"/>
+      <path class="ln" style="--d:3.5s;--t:.2s" pathLength="1" d="M232 276v-8" stroke="#3a3a3e" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <g class="pop" style="--d:3.7s"><path class="fl2" d="M232 246c7 9 9 15 9 19a9 9 0 0 1-18 0c0-4 2-10 9-19z" fill="#f08a3a"/><path class="fl2" d="M232 256c3 4 4 7 4 9a4 4 0 0 1-8 0c0-2 1-5 4-9z" fill="#f9d27a"/></g>
+    <g id="spr" stroke-width="5" stroke-linecap="round"></g>
+  </svg>
+</section>
+
+<canvas id="cf" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:30"></canvas>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const S={
+ disco:()=>`<svg viewBox="0 0 100 100"><g fill="#6fa9ae"><circle cx="20" cy="30" r="6"/><circle cx="72" cy="16" r="6"/><circle cx="50" cy="60" r="6"/><circle cx="86" cy="70" r="6"/><circle cx="16" cy="80" r="5"/></g><g fill="none" stroke="#e0684f" stroke-width="5" stroke-linecap="round"><path d="M36 12q8 6 0 12t2 14"/><path d="M58 34q8-4 12 4t12 2"/><path d="M26 50q10 4 4 14"/></g></svg>`,
+ cstar:()=>`<svg viewBox="0 0 100 100"><path d="M50 7c4 14 9 26 13 30 5 3 18 4 31 6-10 8-21 15-23 20-1 6 3 19 7 31-11-7-22-14-28-14s-17 7-28 14c4-12 8-25 7-31-2-5-13-12-23-20 13-2 26-3 31-6 4-4 9-16 13-30z" fill="#e9c04f"/></svg>`,
+ bolt:()=>`<svg viewBox="0 0 60 100"><path d="M30 6c-14 10 14 18 0 28s14 18 0 28 14 18 0 30" fill="none" stroke="#e0684f" stroke-width="7" stroke-linecap="round"/></svg>`,
+ gem:()=>`<svg viewBox="0 0 100 92"><path d="M50 84C22 64 6 48 7 31 8 18 20 9 32 11c9 1 15 8 18 14 3-6 9-13 18-14 12-2 24 7 25 20 1 17-15 33-43 53z" fill="#ef9f95"/></svg>`,
+ love:()=>`<svg viewBox="0 0 100 100"><g fill="#ef9f95"><ellipse cx="50" cy="24" rx="14" ry="20"/><ellipse cx="50" cy="76" rx="14" ry="20"/><ellipse cx="24" cy="50" rx="20" ry="14"/><ellipse cx="76" cy="50" rx="20" ry="14"/></g><circle cx="50" cy="50" r="13" fill="#e9c04f"/></svg>`};
+{const g=$('#loops');if(g){let h='<ellipse class="o" pathLength="1" style="--d:.6s;--t:.9s" cx="200" cy="472" rx="142" ry="36"/>';for(let k=0;k<24;k++){const a=k/24*Math.PI*2;h+=`<circle class="o" pathLength="1" style="--d:${(.7+k*.03).toFixed(2)}s;--t:.3s" cx="${(200+142*Math.cos(a)).toFixed(1)}" cy="${(472+36*Math.sin(a)).toFixed(1)}" r="7"/>`}g.innerHTML=h}
+ const sp=$('#spr');if(sp){const c=['#ee8ab5','#e8572a','#dcc6ea','#f7cfa6','#f08a3a'];let h='',n=0;for(let k=0;k<26;k++){const x=20+((k*137)%360),y=330+((k*71)%220);if((y>420&&y<525&&x>25&&x<375)||(x>95&&x<330&&y<480))continue;const r=(k*53)%180;h+=`<path class="pop" style="--d:${(3.6+n++*.08).toFixed(2)}s" d="M${x} ${y}l12 0" stroke="${c[k%5]}" transform="rotate(${r} ${x+6} ${y})"/>`}sp.innerHTML=h}
+ const so=new IntersectionObserver(es=>{if(es[0].isIntersecting){$('#slice').classList.add('go');so.disconnect()}},{threshold:.35});so.observe($('#slice'))}
+const fillStk=()=>document.querySelectorAll('.stk[data-s]:empty').forEach(e=>{e.innerHTML=S[e.dataset.s]()});fillStk();
+
+/* confetti */
+const cv=$('#cf'),cx=cv.getContext('2d');let parts=[],raf=0;
+const cols=['#e8572a','#3b8bbe','#f4c443','#df8fbd','#7fbf6a','#8a5aa8','#f7efe1'];
+function size(){cv.width=innerWidth*devicePixelRatio;cv.height=innerHeight*devicePixelRatio}
+size();addEventListener('resize',size);
+function burst(x,y,n=160){
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  const d=devicePixelRatio;
+  for(let i=0;i<n;i++){const a=Math.random()*Math.PI*2,v=4+Math.random()*9;
+    parts.push({x:x*d,y:y*d,vx:Math.cos(a)*v*d,vy:(Math.sin(a)*v-6)*d,w:(6+Math.random()*7)*d,h:(4+Math.random()*5)*d,r:Math.random()*6,vr:(Math.random()-.5)*.3,c:pick(cols),l:0})}
+  if(!raf)raf=requestAnimationFrame(tick)}
+function tick(){
+  cx.clearRect(0,0,cv.width,cv.height);const d=devicePixelRatio;
+  parts=parts.filter(p=>p.y<cv.height+40&&p.l<400);
+  for(const p of parts){p.l++;p.vy+=.22*d;p.vx*=.99;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;
+    cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.fillRect(-p.w/2,-p.h/2,p.w,p.h*Math.abs(Math.cos(p.r*2)));cx.restore()}
+  raf=parts.length?requestAnimationFrame(tick):0}
+function rain(){for(let i=0;i<5;i++)setTimeout(()=>burst(innerWidth*(.1+.2*i),-20,60),i*120)}
+
+/* cake */
+const cake=$('#cake'),blow=$('#blow'),msg=$('#msg');let lit=true;
+function toggle(){
+  lit=!lit;cake.classList.toggle('out',!lit);
+  if(!lit){const b=cake.getBoundingClientRect();burst(b.left+b.width/2,b.top+b.height*.25,220);setTimeout(rain,350);
+    msg.textContent='Η ευχή σου πήγε εκεί που πρέπει. Χρόνια πολλά!';blow.textContent='Άναψέ τα ξανά'}
+  else{msg.textContent='';blow.textContent='Φύσα τα κεράκια'}}
+blow.addEventListener('click',toggle);cake.addEventListener('click',toggle);
+
+
+/* wishes */
+const top6=[
+ ['Χαρά','Να είσαι πάντα ο χαρούμενος άνθρωπος που είσαι, αυτός που φωτίζει κάθε δωμάτιο μόλις μπει.'],
+ ['Τρέλα','Να έχεις πάντα μαζί σου την τρέλα που κουβαλάς.'],
+ ['Υγεία','Υγεία και δύναμη, για να ζήσεις όλα όσα ονειρεύεσαι, ένα ένα.'],
+ ['Αγάπη','Να σε αγκαλιάζουν πάντα άνθρωποι που σε αγαπάνε όσο σου αξίζει. Δηλαδή πάρα πολύ.'],
+ ['Τα 40','Να είναι η πιο γλυκιά, ελεύθερη και γεμάτη σου δεκαετία μέχρι τώρα.'],
+ ['Όνειρα','Να κυνηγάς τα όνειρά σου με την ίδια λαχτάρα και περιέργεια που είχε το μικρό Ματίνι.']];
+const nc=['#fbf6ee','#f3dc9b','#f3c9c0','#fffdf8','#f6d9bf','#d7e6c8'];
+$('#notes').innerHTML=top6.map((w,i)=>`<div class="n" style="--c:${nc[i]};--r:${[-3,2,-1.5,3,-2.5,1.5][i]}deg"><b>${w[0]}</b>${w[1]}</div>`).join('');
+const extra=['Να μη σβήσει ποτέ αυτό το γέλιο σου, που μας κάνει όλους να γελάμε μαζί σου.','Να γεμίζει η καρδιά σου κάθε μέρα με μικρές, απρόσμενες ευτυχίες.','Να αγαπάς τον εαυτό σου τόσο όσο σε αγαπάμε εμείς.','Ταξίδια, μουσικές, χοροί στην κουζίνα και βράδια που δεν θες να τελειώσουν.','Να σου βγαίνουν όλα, κι όσα δεν βγαίνουν να γίνονται ωραίες ιστορίες για να τις λέμε μαζί.','Ένα σπίτι γεμάτο φως, αγκαλιές και ανθρώπους που σε κάνουν να νιώθεις ασφαλής.','Να μείνεις για πάντα ακριβώς εσύ: αστεία, τρυφερή, λίγο τρελή και τόσο αγαπημένη.','Θάρρος για όσα θες να ξεκινήσεις και ηρεμία για όσα θέλουν τον χρόνο τους.','Να ξυπνάς με όρεξη και να κοιμάσαι χαμογελώντας.','Κάθε χρόνο να γιορτάζουμε μαζί σου, όλο και πιο δυνατά.','Να νιώθεις πάντα πόσο σημαντική είσαι για εμάς.','Να μη χάσεις ποτέ αυτή την παιδική ματιά, ίδια με της μικρής Ματίνας στις φωτογραφίες.'];
+let ei=0;const order=extra.map((_,i)=>i).sort(()=>Math.random()-.5);
+$('#nw').addEventListener('click',e=>{const o=$('#one');o.classList.remove('pop');void o.offsetWidth;o.textContent=extra[order[ei++%order.length]];o.classList.add('pop');burst(e.clientX,e.clientY,50)});
+
+/* photos */
+const tapes=['#e9c04f','#6fa9ae','#e0684f','#8bb956','#ef9f95','#c9a77a'];
+const board=[
+ ['p7.jpg','Λήμνος 2026','prt','cstar','right:-6%;top:-8%'],['n','my best friend','#f7efe1'],['p8.jpg','Ματίνι λουλουδίνι','dot','gem','left:-8%;bottom:6%'],['p1.jpg','χιχι','trn','bolt','right:-4%;top:-6%;width:16%'],
+ ['p13.jpg','στα ψηλά με θέα','pol','cstar','left:-7%;top:-7%;width:20%'],['d','disco'],['p3.jpg','παράνοια','prt','bolt','left:-5%;bottom:10%;width:16%'],['p14.jpg','NBA all-stars','trn','disco','right:-8%;top:-6%;width:28%'],
+ ['d','love'],['p4.jpg','εξηγεί κάτι πολύ πολύ σημαντικό','pol','gem','right:-6%;top:-6%;width:20%'],['n','40 and cooler than anyone','#f4c443'],['p5.jpg','everyday powernap','dot','cstar','right:-7%;bottom:8%;width:22%'],
+ ['p6.jpg','μπέμπης','trn'],['p15.jpg','σάντουιτς φιλίας','prt','cstar','right:-6%;top:-10%;width:18%'],['p2.jpg','φιλμάκι & φιλαράκια','pol','love','left:-6%;bottom:2%;width:22%']];
+const ph=[];
+$('#wall').innerHTML=board.map((b,i)=>{
+  const r=[-3,2.5,-1.5,3,-2,1.5][i%6];
+  if(b[0]==='d')return `<div class="ds"><span class="stk" data-s="${b[1]}"></span></div>`;
+  if(b[0]==='n')return `<div class="nt" style="--c:${b[2]};--r:${r}deg">${b[1]}</div>`;
+  ph.push(b);return `<button class="it ${b[2]}" type="button" style="--r:${r}deg;--t:${tapes[i%6]}" data-i="${ph.length-1}"><img src="${b[0]}" alt="${b[1]}"><span>${b[1]}</span>${b[3]?`<i class="stk" data-s="${b[3]}" style="${b[4]}"></i>`:''}</button>`}).join('');
+const reel=[['b6.jpg','σνακ στο λεωφορείο'],['p10.jpg','βόλτες'],['p11.jpg','squad pose'],['b4.jpg','καφεδάκι'],['b5.jpg','βροχή & καφέδες'],['b1.jpg','βράδυ στη Βαρκελώνη'],['p9.jpg','photobooth'],['b2.jpg','χαρτάκια στο ξενοδοχείο'],['b3.jpg','χαρτάκια στο ξενοδοχείο'],['p12.jpg','τι κοιτάμε;']];
+$('#reel').innerHTML=reel.map(p=>{ph.push(p);return `<button class="fr" type="button" data-i="${ph.length-1}"><img src="${p[0]}" alt="${p[1]}"></button>`}).join('');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.it').forEach(el=>io.observe(el));
+const rl=$('#reel');
+const step=d=>rl.scrollBy({left:d*rl.clientWidth*.7,behavior:'smooth'});
+$('#fp').addEventListener('click',()=>step(-1));$('#fx').addEventListener('click',()=>step(1));
+rl.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+const lb=$('#lb');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b)return;const p=ph[b.dataset.i];lb.querySelector('img').src=p[0];lb.querySelector('img').alt=p[1];lb.querySelector('p').textContent=p[1];lb.classList.add('on')});
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+
+fillStk();
+/* envelope intro */
+{const intro=$('#intro'),eb=$('#envb');let done=false;
+ eb.addEventListener('click',()=>{if(done)return;done=true;eb.classList.add('open');
+  setTimeout(()=>{const b=eb.getBoundingClientRect();burst(b.left+b.width/2,b.top,180)},1100);
+  setTimeout(()=>{intro.classList.add('gone');document.documentElement.classList.remove('locked')},1900);
+  setTimeout(()=>intro.remove(),2800)});}
+$('#again').addEventListener('click',e=>{burst(e.clientX,e.clientY,200);rain()});
+}
+</script>
+</body>
+</html>
